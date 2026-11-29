@@ -2,7 +2,7 @@
 title: "[P2P] Dynamical Systems in Multigraphs and Computational Conley Theory"
 collection: blogs
 date: 2026-11-30
-excerpt: "How can we describe a dynamical system as a graphical format?"
+excerpt: "How can we describe a dynamical system as a graph?"
 ---
 
 This material was prepared for a [P2P](https://github.com/hongeun-im/P2P) meeting.
