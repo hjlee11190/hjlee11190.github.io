@@ -1,5 +1,5 @@
 ---
-title: "[Math Studies] Constrained Graph Clustering"
+title: "[Math] Constrained Graph Clustering"
 collection: blogs
 date: 2026-09-08
 excerpt: "Clustering a graph when there are restrictions"

@@ -1,5 +1,5 @@
 ---
-title: "[Math Studies] Dynamical Systems in Multigraphs and Computational Conley Theory"
+title: "[Math] Dynamical Systems in Multigraphs and Computational Conley Theory"
 collection: blogs
 date: 2026-11-30
 excerpt: "How can we describe a dynamical system as a graph?"

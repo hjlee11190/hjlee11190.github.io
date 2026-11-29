@@ -1,5 +1,5 @@
 ---
-title: "[Math Studies] Matrix-weighted Consensus"
+title: "[Math] Matrix-weighted Consensus"
 collection: blogs
 date: 2026-09-15
 excerpt: "Finding a single representative value in a graph"
