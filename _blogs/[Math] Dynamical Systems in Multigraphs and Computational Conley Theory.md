@@ -11,5 +11,5 @@ I came up with the idea for this topic while rereading [Marschall & Savin (2023)
 
 
 <object data="/files/blog_manifold_261005.pdf" type="application/pdf" width="100%" height="80px">
-  <p>This PDF can't be displayed in this browser. Please download it <a href="/files/blog_multigraph_261130.pdf">here</a>.</p>
+  <p>This PDF can't be displayed in this browser. Please download it <a href="/files/blog_multigraphs_261130.pdf">here</a>.</p>
 </object>
